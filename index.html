@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>TODDYZX ROUTINE</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800;900&family=Inter:wght@300;500&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+:root{
+  --bg:#050505;
+  --card:#0e0e0e;
+  --red:#e10600;
+  --white:#ffffff;
+  --gray:#777;
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--white);
+  font-family:Inter, sans-serif;
+}
+
+header{
+  text-align:center;
+  padding:40px 20px 20px;
+}
+header h1{
+  font-family:Orbitron;
+  font-size:78px;
+  letter-spacing:6px;
+  margin:0;
+}
+header h1 span{
+  color:var(--red);
+  text-shadow:0 0 30px var(--red);
+}
+
+.tabs{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  margin:30px 0;
+}
+.tabs button{
+  background:none;
+  border:none;
+  color:white;
+  font-family:Orbitron;
+  font-size:30px;
+  cursor:pointer;
+}
+.tabs button.active{color:var(--red);}
+
+main{
+  max-width:1150px;
+  margin:auto;
+  padding:20px;
+}
+
+.day{
+  background:var(--card);
+  border-left:6px solid var(--red);
+  padding:25px;
+  margin-bottom:25px;
+  border-radius:10px;
+}
+.day h2{
+  font-family:Orbitron;
+  color:var(--red);
+  letter-spacing:3px;
+}
+
+.block strong{
+  color:#ff4d4d;
+  display:block;
+  margin:10px 0 5px;
+}
+
+label{
+  display:flex;
+  gap:10px;
+  margin:6px 0;
+}
+input[type=checkbox]{
+  accent-color:var(--red);
+  transform:scale(1.2);
+}
+
+.hidden{display:none;}
+
+canvas{
+  margin:40px auto;
+  max-width:900px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:var(--gray);
+  border-top:1px solid #1a1a1a;
+}
+footer a{
+  color:#ff4d4d;
+  text-decoration:none;
+  margin:0 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TODDYZX <span>ROUTINE</span></h1>
+
+<div class="tabs">
+  <button class="active" onclick="showTab('pregame')">PRÉ-GAME</button>
+  <button onclick="showTab('treino')">TREINO</button>
+</div>
+</header>
+
+<main>
+
+<!-- ================= PRÉ GAME ================= -->
+<div id="pregame">
+
+<div class="day">
+<h2>PRÉ-GAME — TODOS OS DIAS</h2>
+
+<div class="block">
+<strong>ROTINA DEMON1</strong>
+<label><input type="checkbox">Microflicks focando first bullet</label>
+<label><input type="checkbox">Precisão em alvos pequenos</label>
+<label><input type="checkbox">Consistência sem spray</label>
+</div>
+
+<div class="block">
+<strong>THE RANGE</strong>
+<label><input type="checkbox">2 min microflick Guardian – frente</label>
+<label><input type="checkbox">2 min microflick Guardian – lado</label>
+<label><input type="checkbox">3 min microflick AD AD Vandal – frente</label>
+</div>
+
+<div class="block">
+<strong>DEATHMATCH</strong>
+<label><input type="checkbox">One taps parado (posicionamento)</label>
+<label><input type="checkbox">Abertura de pixel (Sheriff)</label>
+<label><input type="checkbox">Duas balas + pixel (Vandal)</label>
+<label><input type="checkbox">Avançar abrindo pixel AD AD (Vandal)</label>
+<label><input type="checkbox">3 min microflick AD AD Vandal – lado</label>
+<label><input type="checkbox">DM AD AD – counter strafe</label>
+<label><input type="checkbox">DM AD AD – micro ajuste</label>
+</div>
+
+</div>
+</div>
+
+<!-- ================= TREINO ================= -->
+<div id="treino" class="hidden">
+
+<div class="day">
+<h2>SEGUNDA — FLICK</h2>
+<p>Aim Lab: VT MINIGOD – FLICK ORIENTED</p>
+<label><input type="checkbox">DM AD AD – precisão</label>
+<label><input type="checkbox">DM AD AD – duelos médios</label>
+</div>
+
+<div class="day">
+<h2>TERÇA — MICRO</h2>
+<p>Aim Lab: VT MINIGOD – MICRO ORIENTED</p>
+<label><input type="checkbox">DM AD AD – micro ajuste</label>
+<label><input type="checkbox">DM AD AD – first bullet</label>
+</div>
+
+<div class="day">
+<h2>QUARTA — REFLEXO</h2>
+<p>Aim Lab: VT MINIGOD – REFLEX ORIENTED</p>
+<label><input type="checkbox">DM reação rápida</label>
+<label><input type="checkbox">DM AD AD – reação pós strafe</label>
+</div>
+
+<div class="day">
+<h2>QUINTA — ESTABILIDADE</h2>
+<p>Aim Lab: VT MINIGOD – STABILITY ORIENTED</p>
+<label><input type="checkbox">DM AD AD – consistência</label>
+<label><input type="checkbox">DM controle total</label>
+</div>
+
+<div class="day">
+<h2>SEXTA — CONSISTÊNCIA</h2>
+<p>Aim Lab: MICRO + STABILITY</p>
+<label><input type="checkbox">DM controle médio alcance</label>
+<label><input type="checkbox">DM AD AD – calma</label>
+</div>
+
+<div class="day">
+<h2>SÁBADO — TREINO PESADO</h2>
+<p>Aim Lab: MICRO + STABILITY</p>
+<label><input type="checkbox">DM AD AD – volume alto</label>
+<label><input type="checkbox">DM tracking + strafe</label>
+</div>
+
+<div class="day">
+<h2>DOMINGO — POLIMENTO</h2>
+<p>Aim Lab: FLICK + REFLEX</p>
+<label><input type="checkbox">DM flick limpo</label>
+<label><input type="checkbox">DM reflex sob pressão</label>
+</div>
+
+</div>
+
+<!-- ================= EVOLUÇÃO ================= -->
+<canvas id="evolucao"></canvas>
+
+</main>
+
+<footer>
+Discord: toddyzzx |
+<a href="https://www.twitch.tv/toddyzzxd" target="_blank">Twitch</a> |
+<a href="https://www.youtube.com/@toddyzxfps" target="_blank">YouTube</a> |
+<a href="https://www.tiktok.com/@toddyzfps99" target="_blank">TikTok</a>
+</footer>
+
+<script>
+function showTab(tab){
+  document.getElementById('pregame').classList.add('hidden');
+  document.getElementById('treino').classList.add('hidden');
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+  document.getElementById(tab).classList.remove('hidden');
+  event.target.classList.add('active');
+}
+
+document.querySelectorAll("input").forEach(el=>{
+  const key = el.parentElement.textContent;
+  el.checked = localStorage.getItem(key)==="true";
+  el.addEventListener("change",()=>localStorage.setItem(key, el.checked));
+});
+
+const ctx = document.getElementById('evolucao');
+new Chart(ctx,{
+  type:'bar',
+  data:{
+    labels:['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'],
+    datasets:[{
+      label:'Evolução Semanal',
+      data:[1,1,1,1,1,1,1],
+      backgroundColor:'#e10600'
+    }]
+  },
+  options:{responsive:true}
+});
+</script>
+
+</body>
+</html>
